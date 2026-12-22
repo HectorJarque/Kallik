@@ -1,11 +1,184 @@
-<app-header/>
-<app-intro/>
-<app-services/>
-<app-process/>
-<app-includes/>
-<app-about/>
-<app-projects/>
-<app-faq/>
-<app-contact/>
-<app-footer/>
-<app-privacy-modal/>
+@let t = i18n.t();
+<a class="skip" href="#contenido">{{ t.skip }}</a>
+
+<header class="top">
+  <a class="logo" href="#contenido"><img src="img/JarqueBusiness.png" alt="" width="34" height="28"> Héctor Jarque</a>
+
+  <nav [class.open]="ui.menu()">
+    @for (section of sections; track section[0]) {
+      <a [href]="'#' + section[0]" (click)="ui.menu.set(false)">{{ t.nav[section[1]] }}</a>
+    }
+  </nav>
+
+  <div class="actions">
+    <div class="flags">
+      @for (l of languages; track l.code) {
+        <button type="button" (click)="i18n.lang.set(l.code)" [attr.aria-pressed]="i18n.lang() === l.code" [attr.aria-label]="l.label" [title]="l.label">
+          <svg viewBox="0 0 30 20" aria-hidden="true">
+            @switch (l.code) {
+              @case ('es') { <path fill="#c60b1e" d="M0 0h30v20H0z"/><path fill="#ffc400" d="M0 5h30v10H0z"/> }
+              @case ('cat') { <path fill="#fcdd09" d="M0 0h30v20H0z"/><path stroke="#da121a" stroke-width="2.22" d="M0 3.33h30M0 7.78h30M0 12.22h30M0 16.67h30"/> }
+              @default { <path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.5" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="7" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/> }
+            }
+          </svg>
+        </button>
+      }
+    </div>
+    <button type="button" class="text-btn theme" (click)="ui.dark.set(!ui.dark())" [attr.aria-label]="ui.dark() ? t.nav.light : t.nav.dark" [title]="ui.dark() ? t.nav.light : t.nav.dark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        @if (ui.dark()) {
+          <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/>
+        } @else {
+          <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/>
+        }
+      </svg>
+    </button>
+    <button type="button" class="text-btn menu" (click)="ui.menu.set(!ui.menu())" [attr.aria-expanded]="ui.menu()">{{ t.nav.menu }}</button>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="wrap hero">
+    <div>
+      <h1>{{ t.hero.title }}</h1>
+      <p class="lead">{{ t.hero.lead }}</p>
+      <div class="buttons">
+        <a class="btn" href="#contacto">{{ t.hero.cta }}</a>
+        <a class="btn ghost" href="#tipos">{{ t.hero.second }}</a>
+      </div>
+    </div>
+    <aside class="sheet">
+      <h2>{{ t.hero.sheetTitle }}</h2>
+      <dl>
+        @for (row of t.hero.sheet; track $index) {
+          <div><dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>
+        }
+      </dl>
+    </aside>
+  </section>
+
+  <section class="band" id="tipos">
+    <div class="wrap">
+      <h2>{{ t.types.title }}</h2>
+      <p class="intro">{{ t.types.intro }}</p>
+      <app-types />
+      <p class="note">{{ t.types.priceNote }}</p>
+      <div class="callout">
+        <p>{{ t.types.demos }}</p>
+        <a class="btn" href="https://demos.hjarque.com/" target="_blank" rel="noopener">{{ t.types.demosCta }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="incluye">
+    <h2>{{ t.includes.title }}</h2>
+    <p class="intro">{{ t.includes.intro }}</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><td></td>@for (column of t.includes.columns; track $index) { <th scope="col">{{ column }}</th> }</tr>
+        </thead>
+        <tbody>
+          @for (row of t.includes.rows; track $index) {
+            <tr>
+              <th scope="row">{{ row[0] }}</th>
+              @for (i of [1, 2, 3]; track i) {
+                <td [class]="row[i]">{{ row[i] === 'y' ? t.includes.yes : row[i] === 'o' ? t.includes.optional : '—' }}
+                  @if (row[i] === 'n') { <span class="skip">{{ t.includes.no }}</span> }
+                </td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="note">{{ t.includes.note }}</p>
+  </section>
+
+  <section class="band" id="proceso">
+    <div class="wrap">
+      <h2>{{ t.process.title }}</h2>
+      <p class="intro">{{ t.process.intro }}</p>
+      <ol class="steps">
+        @for (step of t.process.steps; track $index) {
+          <li><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap" id="condiciones">
+    <h2>{{ t.terms.title }}</h2>
+    <p class="intro">{{ t.terms.intro }}</p>
+    <dl class="terms">
+      @for (row of t.terms.rows; track $index) {
+        <div><dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>
+      }
+    </dl>
+    <h3>{{ t.terms.changesTitle }}</h3>
+    <ul class="prices">
+      @for (change of t.terms.changes; track $index) {
+        <li><span>{{ change[0] }}</span><b>{{ change[1] }}</b></li>
+      }
+    </ul>
+  </section>
+
+  <section class="band" id="sobre-mi">
+    <div class="wrap two">
+      <div>
+        <h2>{{ t.about.title }}</h2>
+        @for (paragraph of t.about.paragraphs; track $index) { <p>{{ paragraph }}</p> }
+      </div>
+      <div id="proyectos">
+        <h3>{{ t.about.workTitle }}</h3>
+        <ul class="work">
+          @for (project of t.about.projects; track $index) {
+            <li><a [href]="project.url" target="_blank" rel="noopener"><b>{{ project.name }}</b><span>{{ project.text }}</span></a></li>
+          }
+        </ul>
+        <h3 class="more-title">{{ t.about.moreTitle }}</h3>
+        <ul class="more">
+          @for (item of t.about.more; track $index) { <li>{{ item }}</li> }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap narrow" id="faq">
+    <h2>{{ t.faq.title }}</h2>
+    @for (item of t.faq.items; track $index) {
+      <details name="faq"><summary>{{ item[0] }}</summary><p>{{ item[1] }}</p></details>
+    }
+  </section>
+
+  <section class="band" id="contacto">
+    <div class="wrap two">
+      <div>
+        <h2>{{ t.contact.title }}</h2>
+        @for (paragraph of t.contact.paragraphs; track $index) { <p>{{ paragraph }}</p> }
+        <h3>{{ t.contact.helpTitle }}</h3>
+        <ul class="more">
+          @for (item of t.contact.help; track $index) { <li>{{ item }}</li> }
+        </ul>
+        <p class="next">{{ t.contact.next }}</p>
+        <div class="buttons">
+          <a class="btn ghost" href="mailto:jarquebusiness@gmail.com">jarquebusiness&#64;gmail.com</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/hector-jarque-developer/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/HectorJarque" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="form-card"><app-contact /></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>© {{ year }} Kallik</span>
+  <div>
+    <a href="https://github.com/HectorJarque" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/hector-jarque-developer/" target="_blank" rel="noopener">LinkedIn</a>
+    <button type="button" class="link" (click)="ui.privacyOpen.set(true)">{{ t.contact.privacyLink }}</button>
+  </div>
+</footer>
+
+<app-privacy-modal />

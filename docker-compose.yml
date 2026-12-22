@@ -12,8 +12,7 @@ services:
     build: ./backend
     container_name: portfolio-backend
     restart: unless-stopped
-    ports:
-      - "8080:8080"
+    # Sin puerto publicado: solo se llega a él a través de nginx.
     environment:
       SPRING_DATA_MONGODB_URI: mongodb://mongodb:27017/portfolio
       MAIL_USERNAME: ${MAIL_USERNAME}

@@ -1,0 +1,49 @@
+.tabs { display: flex; flex-wrap: wrap; gap: 0 2rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+button { padding: .75rem 0; margin-bottom: -1px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; }
+button[aria-pressed='true'] { color: var(--text); border-color: var(--primary); }
+.view { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.5rem; align-items: center; }
+
+.screen { position: relative; aspect-ratio: 4 / 3; overflow: hidden; container-type: inline-size; background: #fff; color: #1d2b29; border: 1px solid var(--border); border-radius: .75rem; }
+.screen > * { position: absolute; font-size: 3.2cqw; transition: all .7s cubic-bezier(.7, 0, .2, 1); }
+span.brand { left: 5%; top: 5%; font-weight: 700; font-size: 4.2cqw; }
+.side { display: grid; align-content: start; gap: 4cqw; padding: 5cqw 3cqw; background: #1d2b29; }
+.side i { height: 1.4cqw; background: #fff6; }
+.head, .chip, .item, .action { display: flex; align-items: center; white-space: nowrap; overflow: hidden; }
+.photo { background: #cfe3df; }
+.chip { justify-content: center; border: 1px solid #9ab8b2; border-radius: 99px; }
+.item { padding-inline: 2cqw; background: #eef4f2; border-radius: 1.5cqw; }
+.action { justify-content: center; background: #1f7f74; color: #fff; font-weight: 600; border-radius: 1.5cqw; }
+
+/* Presentación: titular, foto grande y un botón. */
+.k0 .side { left: -30%; top: 0; width: 24%; height: 100%; opacity: 0; }
+.k0 .head { left: 5%; top: 17%; width: 90%; height: 10%; font-size: 7cqw; font-weight: 700; }
+.k0 .photo { left: 5%; top: 31%; width: 90%; height: 40%; border-radius: 2cqw; }
+.k0 .chip { left: 40%; top: 74%; width: 20%; height: 0; opacity: 0; }
+.k0 .item { top: 75%; width: 28%; height: 8%; font-size: 0; }
+.k0 .i0 { left: 5%; } .k0 .i1 { left: 36%; } .k0 .i2 { left: 67%; }
+.k0 .action { left: 36%; top: 86%; width: 28%; height: 10%; }
+
+/* Con funciones: buscador, filtros y huecos para reservar. */
+.k1 .side { left: -30%; top: 0; width: 24%; height: 100%; opacity: 0; }
+.k1 .head { left: 5%; top: 17%; width: 90%; height: 11%; padding-inline: 3cqw; border: 1px solid #9ab8b2; border-radius: 2cqw; color: #5b7370; }
+.k1 .photo { left: 5%; top: 32%; width: 90%; height: 0; opacity: 0; }
+.k1 .chip { top: 34%; width: 28%; height: 9%; }
+.k1 .c0 { left: 5%; background: #1d2b29; color: #fff; } .k1 .c1 { left: 36%; } .k1 .c2 { left: 67%; }
+.k1 .item { top: 49%; width: 28%; height: 30%; justify-content: center; font-size: 5cqw; font-weight: 700; }
+.k1 .i0 { left: 5%; } .k1 .i1 { left: 36%; } .k1 .i2 { left: 67%; }
+.k1 .action { left: 5%; top: 84%; width: 90%; height: 11%; }
+
+/* Zona privada: menú lateral, registros y guardar. */
+.k2 .brand { left: 30%; }
+.k2 .side { left: 0; top: 0; width: 24%; height: 100%; }
+.k2 .head { left: 30%; top: 16%; width: 60%; height: 9%; font-size: 5cqw; font-weight: 700; }
+.k2 .photo { left: 30%; top: 28%; width: 65%; height: .4cqw; }
+.k2 .chip { left: 30%; top: 30%; width: 15%; height: 0; opacity: 0; }
+.k2 .item { left: 30%; width: 65%; height: 12%; }
+.k2 .i0 { top: 33%; } .k2 .i1 { top: 48%; } .k2 .i2 { top: 63%; }
+.k2 .action { left: 70%; top: 83%; width: 25%; height: 11%; }
+
+h3 { margin: 0 0 .75rem; font-size: 1.5rem; }
+.price { margin-top: 1.5rem; color: var(--text); font-size: 1.1rem; }
+.price b { font-size: 2rem; color: var(--primary); }
+@media (prefers-reduced-motion: reduce) { .screen > * { transition: none; } }

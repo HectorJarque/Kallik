@@ -1,0 +1,28 @@
+@let ui = t().types;
+@let type = ui.list[active()];
+<div class="tabs" role="group" [attr.aria-label]="ui.title">
+  @for (item of ui.list; track $index) {
+    <button type="button" [attr.aria-pressed]="active() === $index" (click)="active.set($index)">{{ item.tab }}</button>
+  }
+</div>
+
+<div class="view">
+  <div [class]="'screen k' + active()" aria-hidden="true">
+    <span class="brand">{{ ui.screen.brand }}</span>
+    <span class="side"><i></i><i></i><i></i></span>
+    <span class="head">{{ active() === 1 ? ui.screen.search : ui.screen.head }}</span>
+    <span class="photo"></span>
+    @for (i of [0, 1, 2]; track i) {
+      <span [class]="'chip c' + i">{{ ui.screen.filters[i] }}</span>
+      <span [class]="'item i' + i">{{ active() === 2 ? ui.screen.panel[i] : ui.screen.items[i] }}</span>
+    }
+    <span class="action">{{ active() === 2 ? ui.screen.save : ui.screen.button }}</span>
+  </div>
+
+  <div class="detail" aria-live="polite">
+    <h3>{{ type.name }}</h3>
+    <p>{{ type.text }}</p>
+    <p><strong>{{ ui.examples }}:</strong> {{ type.examples }}</p>
+    <p class="price">{{ ui.from }} <b>{{ type.price }}</b></p>
+  </div>
+</div>

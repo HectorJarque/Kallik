@@ -1,223 +1,391 @@
 {
+  "meta": {
+    "title": "Héctor Jarque · Custom websites for businesses",
+    "description": "Custom websites, clear and easy to use. Types of website, guide prices, what is included and how I work."
+  },
+  "skip": "Skip to content",
   "nav": {
-    "whatIDo": "What I Do",
-    "aboutMe": "About Me",
-    "projects": "Projects",
-    "faq": "FAQ",
-    "contact": "Contact"
+    "types": "Types and prices",
+    "process": "How I work",
+    "terms": "Terms",
+    "about": "About me",
+    "faq": "Questions",
+    "contact": "Contact",
+    "menu": "Menu",
+    "light": "Light",
+    "dark": "Dark"
   },
-  "header": {
-    "toggleTheme": "Toggle theme",
-    "toggleMenu": "Open menu"
+  "hero": {
+    "title": "I build custom websites, clear and easy to use",
+    "lead": "Nothing unnecessary. Each website is designed for your business: you tell me what you need, we agree on it and I build it.",
+    "cta": "Ask for a quote",
+    "second": "See prices",
+    "sheetTitle": "At a glance",
+    "sheet": [
+      [
+        "Price",
+        "From €350 + VAT, fixed before we start"
+      ],
+      [
+        "Time",
+        "2 weeks to 1 month for a simple website"
+      ],
+      [
+        "Payment",
+        "50% to start and 50% on delivery"
+      ],
+      [
+        "Languages",
+        "Castellano, català and English"
+      ]
+    ]
   },
-  "intro": {
-    "heading": "I build custom websites, clear and easy to use",
-    "tagline": "No unnecessary stuff. Every site is unique — I can take inspiration from what you like and adapt it to what you need",
-    "servicesOverview": "I build websites tailored to each case: from simple pages to interactive projects with forms, search, dynamic content or even text-only sites. Whatever you need, we can plan and build it.",
-    "hostingNote": "I can handle the domain and hosting if you want to forget about the technical side, or leave it all in your hands. I can also maintain the site month to month, or hand everything over (code, domain and hosting) so it's fully yours with no dependency."
+  "types": {
+    "title": "Which website you need",
+    "intro": "It depends on what you want it to do. Click each one and see the difference.",
+    "from": "From",
+    "examples": "For example",
+    "list": [
+      {
+        "tab": "So people find you",
+        "name": "Presentation website",
+        "text": "It shows who you are, what you offer, your photos, opening hours and how to get there. Visitors call, write or come to see you.",
+        "examples": "A bar, a hair salon, a plumber or a clinic that wants to be found.",
+        "price": "€350"
+      },
+      {
+        "tab": "So people do things",
+        "name": "Website with features",
+        "text": "Besides informing, your customers do something on it: book an appointment or a table, search your products or ask for a quote through a form.",
+        "examples": "A restaurant with bookings, an estate agent with search or an academy with sign-ups.",
+        "price": "€750"
+      },
+      {
+        "tab": "So you manage it",
+        "name": "Website with private area",
+        "text": "Customers see the website and you have a password-protected part where you change prices and photos, or see bookings and orders.",
+        "examples": "A shop that updates its catalogue or a centre that runs its diary from the website.",
+        "price": "€1,200"
+      }
+    ],
+    "screen": {
+      "brand": "Your business",
+      "head": "Welcome",
+      "button": "Call",
+      "search": "Search…",
+      "filters": [
+        "Today",
+        "Tomorrow",
+        "Saturday"
+      ],
+      "items": [
+        "13:30",
+        "14:00",
+        "14:30"
+      ],
+      "panel": [
+        "Booking · Ana, 4",
+        "Booking · Luis, 2",
+        "Order · no. 18"
+      ],
+      "save": "Save"
+    },
+    "priceNote": "Guide prices. They do not include VAT, domain or hosting, which you pay for. The final price is a fixed quote with no commitment, after we talk and I know what you need.",
+    "demos": "Not sure which one is yours? Try eight example websites as if you were a customer.",
+    "demosCta": "See the demos"
   },
-  "stats": {
-    "time": "Fast",
-    "responseTime": "Response time",
-    "type": "Fixed",
-    "budget": "Fixed budget",
-    "remote": "Remote",
-    "langs": "Languages"
-  },
-  "services": {
-    "title": "Types of websites I build",
-    "intro": "Depending on what you need, I can build different types of websites",
-    "static": {
-      "title": "To show what you offer",
-      "description": "Simple and fast website, built to measure and without complications. Loads instantly and can be hosted anywhere.",
-      "ideal": "Brands that use this type of website"
-    },
-    "dynamic": {
-      "title": "For your users to interact",
-      "description": "Filters, search engines, content that changes instantly, smart forms and connections to external APIs.",
-      "ideal": "Platforms that use this type of website"
-    },
-    "hybrid": {
-      "title": "To manage your content",
-      "description": "Public side for clients and a private side to manage content without touching code.",
-      "ideal": "Services that use this type of website"
-    },
-    "pricing": {
-      "title": "About pricing:",
-      "description": "Every project is different. I usually come in below market rate because I prioritise quality and doing things right over inflating budgets. Whatever you need, we adjust everything without commitment."
-    },
-    "demos": {
-      "title": "Not sure what type of website you need?",
-      "description": "I've prepared 8 demos so you can see what your business would look like with each style.",
-      "cta": "View demos"
-    }
+  "includes": {
+    "title": "What each one includes",
+    "intro": "What comes as standard, in plain words.",
+    "columns": [
+      "Presentation",
+      "With features",
+      "Private area"
+    ],
+    "yes": "Yes",
+    "no": "No",
+    "optional": "If needed",
+    "rows": [
+      [
+        "Looks good on phone, tablet and computer",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Secure connection (the padlock in the browser)",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Ready for Google to understand it",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Loads fast",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Buttons to call, write to you or open the map",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Form to contact you or book",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Search and filters",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Connection with other services (maps, bookings, payments)",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Stores information: bookings, orders or customers",
+        "n",
+        "o",
+        "y"
+      ],
+      [
+        "Private area with your username and password",
+        "n",
+        "n",
+        "y"
+      ],
+      [
+        "You change texts, photos and prices, no coding needed",
+        "n",
+        "n",
+        "y"
+      ]
+    ],
+    "note": "The domain (your address on the internet) and hosting (where the website lives) are not in the price: you pay for them. If you like, I can arrange and set them up."
   },
   "process": {
     "title": "How we work",
-    "intro": "A simple process with no surprises, from start to finish",
-    "step1": {
-      "title": "You tell me your idea",
-      "description": "We talk about what you need, no commitment or jargon. You can reach out with half an idea and we'll define it together."
-    },
-    "step2": {
-      "title": "I prepare a proposal",
-      "description": "I define the scope, price and estimated timeline. No fine print. If it doesn't fit, no problem."
-    },
-    "step3": {
-      "title": "I build the website",
-      "description": "I build the site with the right technologies for your project and keep you updated on progress."
-    },
-    "step4": {
-      "title": "We review together",
-      "description": "I show you the result before publishing and we adjust whatever is needed. Revisions are included."
-    },
-    "step5": {
-      "title": "Final launch",
-      "description": "The site goes live ready to go. I hand over all access and explain everything you need to know."
-    }
+    "intro": "Everything is agreed before the price is fixed.",
+    "steps": [
+      {
+        "title": "We talk",
+        "text": "You tell me your idea, even if it is half formed. No commitment, no jargon."
+      },
+      {
+        "title": "Fixed quote",
+        "text": "I explain what the website includes, what it costs and how long it takes. We adjust whatever is needed until you agree."
+      },
+      {
+        "title": "I build it",
+        "text": "Once 50% is paid I start, and I show you how it is going."
+      },
+      {
+        "title": "Delivery",
+        "text": "You see the finished website, pay the rest and I publish it. If you want, I hand over the code and access so it is yours."
+      }
+    ]
   },
-  "includes": {
-    "title": "What your website includes",
-    "intro": "Everything that comes as standard depending on the type of website, with no hidden costs",
-    "note": "Domain and hosting can be managed separately or included in the budget if you prefer.",
-    "feature": {
-      "responsive": "Responsive design (mobile, tablet and desktop)",
-      "https": "HTTPS and basic security",
-      "seo": "Basic SEO (meta tags, correct structure)",
-      "speed": "Page load speed optimisation",
-      "support": "Post-delivery support (2 weeks)",
-      "contact": "Functional contact form",
-      "api": "External API integration",
-      "database": "Database",
-      "admin": "Admin panel",
-      "cms": "No-code content management"
-    }
+  "terms": {
+    "title": "Clear terms",
+    "intro": "So there are no surprises on either side.",
+    "rows": [
+      [
+        "Payment",
+        "Half to start and half on delivery. I prefer cash; bank transfer or Bizum also work."
+      ],
+      [
+        "What is included",
+        "What we agree when the quote is fixed. It depends on the type of website."
+      ],
+      [
+        "VAT, domain and hosting",
+        "Not included in the prices. They are paid by the client."
+      ],
+      [
+        "Changes",
+        "Anything requested after the price is fixed is charged separately, depending on its size."
+      ],
+      [
+        "One month of cover (optional)",
+        "€60. For one month I check the website if something fails, it is attacked or something gets deleted. It does not include design or code changes, except fixing a security flaw."
+      ]
+    ],
+    "changesTitle": "What a change costs",
+    "changes": [
+      [
+        "Small change (a text, a photo, opening hours)",
+        "from €50"
+      ],
+      [
+        "New page",
+        "from €150"
+      ],
+      [
+        "New feature (bookings, payments, private area)",
+        "separate quote"
+      ]
+    ]
   },
   "about": {
-    "title": "Who is behind this",
-    "intro": "My name is Héctor Jarque. I started from scratch studying web development and building projects on my own, breaking things and learning until I really understood how websites work.",
-    "location": "I live in Valencia. I work remotely without any issue, and if you're nearby we can grab a coffee.",
-    "learning": "I started knowing nothing and built projects step by step until I could develop complete websites and understand what's behind every part.",
-    "honesty": "I don't sell smoke. If something can't be done, I'll tell you. If it can but it's not a good idea for any reason, I'll explain that clearly too.",
-    "techTitle": "Technology I usually work with"
-  },
-  "projects": {
-    "title": "Some things I've built",
-    "intro": "To keep learning, I've been creating different web projects",
-    "staticTag": "Static website",
-    "dynamicTag": "Dynamic website",
-    "hybridTag": "Hybrid website",
-    "portfolio": {
-      "title": "This portfolio",
-      "description": "The site you're looking at. Built with Angular, Kotlin, Spring Boot and MongoDB — includes a working contact form and multilingual support.",
-      "screenshotAlt": "Portfolio screenshot"
-    },
-    "uwutrack": {
-      "title": "UwU-Track",
-      "description": "A local manga scraping and reading platform. Add your favourite manga's URL and UwU-Track downloads it automatically, keeping it updated chapter by chapter."
-    },
-    "experience": {
-      "tag": "Work experience",
-      "title": "3 months in a fintech development team",
-      "description": "Frontend and backend, feature improvements and work in a real tech environment."
-    },
-    "demos": {
-      "title": "Sample websites",
-      "description": "Different styles and industries to provide real examples of what can be built."
-    },
-    "viewProject": "Visit website",
-    "viewOnGithub": "View on GitHub"
+    "title": "Who will build it",
+    "paragraphs": [
+      "I am Héctor Jarque, a software developer with more than a year of experience in the tech sector, building software in teams and for real products.",
+      "Outside work I also build my own projects, from start to finish.",
+      "No empty promises. If something cannot be done, or can be done but is not good for you, I tell you."
+    ],
+    "workTitle": "See it working",
+    "projects": [
+      {
+        "name": "hjarque.com",
+        "url": "https://hjarque.com/",
+        "text": "My entry page: who I am and where to start."
+      },
+      {
+        "name": "This portfolio",
+        "url": "https://kallik.hjarque.com/",
+        "text": "All the information, in three languages, with a form that reaches my inbox."
+      },
+      {
+        "name": "The demos",
+        "url": "https://demos.hjarque.com/",
+        "text": "Eight websites for made-up businesses that you can use as a customer."
+      }
+    ],
+    "moreTitle": "And quite a lot more on my own",
+    "more": [
+      "My own OneDrive-style cloud, built from scratch",
+      "Complete web applications, from the database to the screen",
+      "My own servers, where I publish and maintain what I make",
+      "All sorts of projects to try ideas and keep learning"
+    ]
   },
   "faq": {
-    "title": "Frequently asked questions",
-    "intro": "What people usually ask before getting in touch",
-    "q1": "How much does a website cost?",
-    "q1Answer": "It depends on the type and what you need. There's no fixed price because every project is different. Tell me what you have in mind and I'll put together a quote with no commitment.",
-    "q2": "How long does it take to build a website?",
-    "q2Answer": "A simple static site can be ready in 1-2 weeks. A dynamic or hybrid one can take 3-6 weeks depending on complexity. I give you an estimated timeline when preparing the proposal.",
-    "q3": "Do I need to know about technology to work with you?",
-    "q3Answer": "Not at all. I adapt to any level. If you have half an idea, we'll develop it together. If you have it all figured out, even better. No need to know anything about code or servers.",
-    "q4": "What's the difference between a static and a dynamic website?",
-    "q4Answer": "A static site displays fixed information and loads very fast. A dynamic one allows things like user registrations, real-time filters or connections to other platforms. Most small businesses start with a static site and expand later.",
-    "q5": "Do you handle hosting and the domain?",
-    "q5Answer": "Not by default, but I can take care of it if you don't want the hassle. It would be added to the budget. If you already have your own hosting, I can work with that too.",
-    "q6": "Can I see how it looks before it goes live?",
-    "q6Answer": "Yes, always. Before publishing anything I show you the result in a staging environment and we make all the necessary revisions. Nothing goes live until you're happy with it.",
-    "q7": "Can I make changes after it's published?",
-    "q7Answer": "Yes. The first 2 weeks of support are included for minor tweaks. For bigger changes after that period we'd discuss it as a new project.",
-    "q8": "Do you only work with businesses or also with individuals?",
-    "q8Answer": "Both. It doesn't matter if you're self-employed, run a small business or are an individual who wants to build something. If the project makes sense, I'm interested."
+    "title": "Frequent questions",
+    "items": [
+      [
+        "How much does a website cost?",
+        "From €350 for a presentation website, €750 with features and €1,200 with a private area, excluding VAT, domain and hosting. The exact price is fixed after we talk, with no commitment."
+      ],
+      [
+        "How long does it take?",
+        "A simple website, 2 weeks to 1 month. A complex one built from scratch can take several months. I give you the timing with the quote."
+      ],
+      [
+        "Do I need to know about technology?",
+        "No. If you know what you want to achieve, we work out the rest together."
+      ],
+      [
+        "What is the difference between a simple website and one with features?",
+        "A simple one shows information. One with features lets your customers book, search or fill something in, so it takes more work."
+      ],
+      [
+        "Do you handle domain and hosting?",
+        "If you like, I arrange and set them up, but you pay their cost and it is not part of the website price. If you already have them, I work with them."
+      ],
+      [
+        "Do I see the website before it is published?",
+        "Yes. I show it to you while I build it and once finished, before publishing."
+      ],
+      [
+        "What if I want to change something later?",
+        "You can, and it is charged separately: from €50 for a small change and from €150 for a new page."
+      ],
+      [
+        "Do you also work with private individuals?",
+        "Yes. Whether you are self-employed, have a company or it is a personal project."
+      ]
+    ]
   },
   "contact": {
     "title": "Let's talk",
-    "emailPrompt": "The best thing is to send me an email telling me what you have in mind.",
-    "existingSite": "If you already have a website, send it over and I'll take a look. I can give you quick feedback on what I'd improve, no commitment or cost.",
-    "noWorries": "You don't need to know about technology or have everything figured out. As long as you know what you want, we'll make it happen.",
-    "formTitle": "Send me a message",
+    "paragraphs": [
+      "Tell me what you have in mind. You do not need to have it all clear.",
+      "If you already have a website, include its address. And if you come from the demos, paste the text you copied."
+    ],
     "name": "Your name",
     "email": "Your email",
     "subject": "Subject",
     "message": "Message",
     "send": "Send",
-    "sending": "Sending...",
-    "successMessage": "Message sent! I'll get back to you within 24h.",
-    "errorMessage": "Failed to send. Email me directly if the problem persists."
+    "sending": "Sending…",
+    "success": "Message sent. I will reply to the email you gave.",
+    "error": "It could not be sent. Write to me directly by email.",
+    "notice": "I only use your data to reply to you.",
+    "privacyLink": "Privacy policy",
+    "helpTitle": "To prepare your quote it helps to know",
+    "help": [
+      "What your business does",
+      "What you want people to be able to do on the website",
+      "Whether you already have a website, domain or logo",
+      "When you would like to have it"
+    ],
+    "next": "Then I read your message, we go over the details and I send you a fixed quote. No commitment."
   },
   "validation": {
     "name": {
-      "minLength": "Minimum 2 characters",
-      "pattern": "Letters, spaces and hyphens only"
+      "minLength": "At least 2 characters",
+      "pattern": "Only letters, spaces and hyphens"
     },
     "email": {
       "required": "Email is required",
-      "format": "Enter a valid email (e.g. name@domain.com)"
+      "format": "Enter a valid email"
     },
     "subject": {
-      "minLength": "Minimum 3 characters"
+      "minLength": "At least 3 characters"
     },
     "message": {
-      "minLength": "Minimum 10 characters"
+      "minLength": "At least 10 characters"
     }
-  },
-  "carousel": {
-    "prev": "Previous",
-    "next": "Next"
   },
   "privacy": {
     "title": "Privacy policy",
-    "linkLabel": "Privacy policy",
     "close": "Close",
-    "responsible": {
-      "title": "Data controller",
-      "text": "Héctor Jarque — jarquebusiness@gmail.com. This policy applies to data collected through the contact form on this website."
-    },
-    "data": {
-      "title": "Data collected",
-      "text": "Through the contact form we collect name, email address, subject and message. No payment data, sensitive data or data from minors is collected."
-    },
-    "purpose": {
-      "title": "Purpose of processing",
-      "text": "Data is used solely to respond to the enquiry submitted and, where applicable, to manage a collaboration proposal. It is not used for advertising or any other purpose."
-    },
-    "legal": {
-      "title": "Legal basis",
-      "text": "Processing is based on the consent of the data subject, freely given by submitting the form (Art. 6.1.a GDPR)."
-    },
-    "storage": {
-      "title": "Data retention",
-      "text": "Data is retained for as long as necessary to handle the enquiry. Once resolved, it is deleted unless a contractual relationship justifies its retention."
-    },
-    "recipients": {
-      "title": "Recipients",
-      "text": "Data is not shared with third parties. Messages are received in a Gmail account (Google LLC), subject to Google's privacy terms and the applicable international data transfer agreement."
-    },
-    "rights": {
-      "title": "Your rights",
-      "text": "You can exercise your rights of access, rectification, erasure, objection, restriction and portability by writing to jarquebusiness@gmail.com. If you believe the processing is not correct, you may lodge a complaint with the Spanish Data Protection Agency (aepd.es)."
-    },
-    "cookies": {
-      "title": "Cookies",
-      "text": "This site does not use tracking or third-party cookies. Only strictly necessary technical cookies required for the site to function are used."
-    }
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "title": "1. Controller",
+        "text": "Héctor Jarque. Contact for any question about your data: jarquebusiness@gmail.com."
+      },
+      {
+        "title": "2. Data processed",
+        "text": "What you write in the form: name, email, subject and message. For operation and security the server also processes technical data such as your IP address. No payment data or special categories of data are requested. The form is not aimed at children under 14."
+      },
+      {
+        "title": "3. Purpose",
+        "text": "To answer your enquiry, prepare a quote and, if you accept it, manage the work. The IP address is used to prevent abusive submissions. No advertising is sent and no profiles are built."
+      },
+      {
+        "title": "4. Legal basis",
+        "text": "Your consent when you send the form and pre-contractual steps at your request (Article 6.1.a and 6.1.b GDPR). To prevent abuse, legitimate interest (Article 6.1.f)."
+      },
+      {
+        "title": "5. Retention",
+        "text": "For as long as needed to deal with your enquiry, a possible quote or the work, and afterwards for the periods required by law. You can ask for deletion at any time. The per-IP submission control is cleared within an hour; server technical logs are kept only as long as necessary."
+      },
+      {
+        "title": "6. Others involved",
+        "text": "Data is neither sold nor shared. Google (the message arrives in a Gmail account) and Cloudflare (which carries the website traffic) act as providers. Both may process data outside the European Economic Area under the EU-US Data Privacy Framework."
+      },
+      {
+        "title": "7. Your rights",
+        "text": "You can request access, rectification, erasure, objection, restriction and portability, and withdraw your consent, by writing to jarquebusiness@gmail.com. If you believe your rights have not been respected, you can complain to the Spanish Data Protection Agency (www.aepd.es)."
+      },
+      {
+        "title": "8. Cookies",
+        "text": "This website uses no tracking or advertising cookies. It only stores in your browser the language and light or dark mode you choose."
+      }
+    ]
   }
 }

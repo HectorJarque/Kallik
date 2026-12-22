@@ -1,167 +1,337 @@
 {
+  "meta": {
+    "title": "Héctor Jarque · Webs a mida per a negocis",
+    "description": "Webs a mida, clares i fàcils d'usar. Tipus de web, preus orientatius, què inclou i com treballe."
+  },
+  "skip": "Salta al contingut",
   "nav": {
-    "whatIDo": "Què faig",
-    "aboutMe": "Sobre mi",
-    "projects": "Projectes",
-    "faq": "FAQ",
-    "contact": "Contacte"
+    "types": "Tipus i preus",
+    "process": "Com treballe",
+    "terms": "Condicions",
+    "about": "Sobre mi",
+    "faq": "Preguntes",
+    "contact": "Contacte",
+    "menu": "Menú",
+    "light": "Clar",
+    "dark": "Fosc"
   },
-  "header": {
-    "toggleTheme": "Canviar tema",
-    "toggleMenu": "Obrir menú"
+  "hero": {
+    "title": "Faig webs a mida, clares i fàcils d'usar",
+    "lead": "Sense coses innecessàries. Cada web es dissenya per al teu negoci: m'expliques què necessites, ho acordem i la construïsc.",
+    "cta": "Demanar pressupost",
+    "second": "Veure preus",
+    "sheetTitle": "D'una ullada",
+    "sheet": [
+      [
+        "Preu",
+        "Des de 350 € + IVA, tancat abans de començar"
+      ],
+      [
+        "Termini",
+        "De 2 setmanes a 1 mes una web senzilla"
+      ],
+      [
+        "Pagament",
+        "50 % en començar i 50 % en entregar"
+      ],
+      [
+        "T'atenc en",
+        "Castellano, català i English"
+      ]
+    ]
   },
-  "intro": {
-    "heading": "Faig webs a mida, clares i fàcils d'usar",
-    "tagline": "Sense coses innecessàries. Cada web és única, puc inspirar-me en el que t'agradi i adaptar-la al que necessitis",
-    "servicesOverview": "Faig webs adaptades a cada cas: des de pàgines simples fins a projectes interactius amb formularis, cercadors, contingut dinàmic o fins i tot webs només de text. El que necessitis, es pot plantejar i construir.",
-    "hostingNote": "Puc encarregar-me del domini i l'allotjament si vols oblidar-te del tècnic, o deixar-ho tot a les teves mans. També puc mantenir la web mes a mes o entregar-te-ho tot (codi, domini i allotjament) perquè sigui teva sense dependència."
+  "types": {
+    "title": "Quina web necessites",
+    "intro": "Depén del que vulgues que faça. Prem en cada una i mira la diferència.",
+    "from": "Des de",
+    "examples": "Per exemple",
+    "list": [
+      {
+        "tab": "Perquè et coneguen",
+        "name": "Web de presentació",
+        "text": "Mostra qui eres, què oferixes, les teues fotos, l'horari i com arribar. Qui la visita et telefona, t'escriu o va a veure't.",
+        "examples": "Un bar, una perruqueria, un llanterner o una clínica que vol que la troben.",
+        "price": "350 €"
+      },
+      {
+        "tab": "Perquè facen coses",
+        "name": "Web amb funcions",
+        "text": "A més d'informar, els teus clients hi fan alguna cosa: demanen cita, reserven, busquen entre els teus productes o et demanen pressupost amb un formulari.",
+        "examples": "Un restaurant amb reserves, una immobiliària amb cercador o una acadèmia amb inscripcions.",
+        "price": "750 €"
+      },
+      {
+        "tab": "Per a gestionar-la tu",
+        "name": "Web amb zona privada",
+        "text": "Els clients veuen la web i tu tens una part amb contrasenya on canvies preus i fotos, o veus les reserves i les comandes.",
+        "examples": "Una botiga que actualitza el catàleg o un centre que porta l'agenda des de la web.",
+        "price": "1.200 €"
+      }
+    ],
+    "screen": {
+      "brand": "El teu negoci",
+      "head": "Benvingut",
+      "button": "Telefonar",
+      "search": "Buscar…",
+      "filters": [
+        "Hui",
+        "Demà",
+        "Dissabte"
+      ],
+      "items": [
+        "13:30",
+        "14:00",
+        "14:30"
+      ],
+      "panel": [
+        "Reserva · Anna, 4",
+        "Reserva · Lluís, 2",
+        "Comanda · núm. 18"
+      ],
+      "save": "Guardar"
+    },
+    "priceNote": "Preus orientatius. No inclouen l'IVA, el domini ni l'allotjament, que van a càrrec teu. El definitiu és un pressupost tancat i sense compromís, després de parlar i saber què necessites.",
+    "demos": "No saps quina és la teua? Prova huit webs d'exemple com si fores un client.",
+    "demosCta": "Veure les demos"
   },
-  "stats": {
-    "time": "Ràpid",
-    "responseTime": "Temps de resposta",
-    "type": "Fix",
-    "budget": "Pressupost tancat",
-    "remote": "Remot",
-    "langs": "Idiomes"
-  },
-  "services": {
-    "title": "Tipus de web que faig",
-    "intro": "Depenent del que necessitis, puc fer diferents tipus de web",
-    "static": {
-      "title": "Per mostrar el que ofereixes",
-      "description": "Pàgina web senzilla i ràpida, feta a mida i sense complicacions. Carrega a l'instant i s'allotja a qualsevol lloc.",
-      "ideal": "Marques que fan servir aquest tipus de web"
-    },
-    "dynamic": {
-      "title": "Perquè els teus usuaris interactuïn",
-      "description": "Filtres, cercadors, contingut que canvia a l'instant, formularis intel·ligents i connexions amb APIs externes.",
-      "ideal": "Plataformes que fan servir aquest tipus de web"
-    },
-    "hybrid": {
-      "title": "Per gestionar el teu contingut",
-      "description": "Part pública per a clients i part privada per gestionar contingut sense tocar codi.",
-      "ideal": "Serveis que fan servir aquest tipus de web"
-    },
-    "pricing": {
-      "title": "Sobre preus:",
-      "description": "Cada projecte és diferent. Normalment sol estar per sota del preu de mercat perquè prioritzo l'experiència i construir coses ben fetes abans que inflar pressupostos. Segons el que necessitis, ho ajustem tot sense compromís."
-    },
-    "demos": {
-      "title": "No saps quin tipus de web necessites?",
-      "description": "He preparat 8 demostracions perquè puguis veure com quedaria el teu negoci amb cada estil.",
-      "cta": "Veure demostracions"
-    }
+  "includes": {
+    "title": "Què inclou cada una",
+    "intro": "El que ve de sèrie, sense paraules rares.",
+    "columns": [
+      "Presentació",
+      "Amb funcions",
+      "Zona privada"
+    ],
+    "yes": "Sí",
+    "no": "No",
+    "optional": "Si cal",
+    "rows": [
+      [
+        "Es veu bé en mòbil, tauleta i ordinador",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Connexió segura (el cadenat del navegador)",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Preparada perquè Google l'entenga",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Càrrega ràpida",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Botons per a telefonar, escriure't o obrir el mapa",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Formulari perquè t'escriguen o demanen cita",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Cercador i filtres",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Connexió amb altres serveis (mapes, reserves, pagaments)",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Guarda informació: reserves, comandes o clients",
+        "n",
+        "o",
+        "y"
+      ],
+      [
+        "Zona privada amb el teu usuari i contrasenya",
+        "n",
+        "n",
+        "y"
+      ],
+      [
+        "Canvies textos, fotos i preus tu, sense saber programar",
+        "n",
+        "n",
+        "y"
+      ]
+    ],
+    "note": "El domini (la teua adreça en internet) i l'allotjament (on viu la web) no van en el preu: van a càrrec teu. Si vols, m'encarregue jo de contractar-los i configurar-los."
   },
   "process": {
     "title": "Com treballem",
-    "intro": "Un procés senzill i sense sorpreses, de principi a fi",
-    "step1": {
-      "title": "Em comptes la teva idea",
-      "description": "Parlem del que necessites, sense compromís ni tecnicismes. Pots escriure'm amb mitja idea i ho anem definint junts."
-    },
-    "step2": {
-      "title": "Et preparo una proposta",
-      "description": "Defineixo l'abast, el preu i el temps estimat. Sense lletra petita. Si no encaixa, no passa res."
-    },
-    "step3": {
-      "title": "Desenvolupo la web",
-      "description": "Construeixo la web amb les tecnologies adequades per al teu projecte. T'aniré informant de l'avenç."
-    },
-    "step4": {
-      "title": "Revisem junts",
-      "description": "Et mostro el resultat abans de publicar i ajustem el que faci falta. Les revisions estan incloses."
-    },
-    "step5": {
-      "title": "Publicació final",
-      "description": "La web surt a producció llesta per funcionar. Et lliuro els accessos i t'explico el que necessitis saber."
-    }
+    "intro": "Tot queda parlat abans de tancar el preu.",
+    "steps": [
+      {
+        "title": "Parlem",
+        "text": "M'expliques la teua idea, encara que siga a mitges. Sense compromís ni tecnicismes."
+      },
+      {
+        "title": "Pressupost tancat",
+        "text": "T'explique què porta la web, quant costa i quant tarde. Ajustem el que calga fins que hi estigues d'acord."
+      },
+      {
+        "title": "La construïsc",
+        "text": "Amb el 50 % pagat comence, i et vaig ensenyant com avança."
+      },
+      {
+        "title": "Entrega",
+        "text": "Veus la web acabada, es paga la resta i la publique. Si vols, t'entregue el codi i els accessos perquè siga teua."
+      }
+    ]
   },
-  "includes": {
-    "title": "Què inclou la teva web",
-    "intro": "Tot el que ve de sèrie segons el tipus de web, sense costos ocults",
-    "note": "Domini i allotjament es poden gestionar per separat o incloure en el pressupost si ho prefereixes.",
-    "feature": {
-      "responsive": "Disseny responsive (mòbil, tauleta i escriptori)",
-      "https": "HTTPS i seguretat bàsica",
-      "seo": "SEO bàsic (meta tags, estructura correcta)",
-      "speed": "Optimització de velocitat de càrrega",
-      "support": "Suport post-lliurament (2 setmanes)",
-      "contact": "Formulari de contacte funcional",
-      "api": "Integració amb APIs externes",
-      "database": "Base de dades",
-      "admin": "Panell d'administració",
-      "cms": "Gestió de contingut sense codi"
-    }
+  "terms": {
+    "title": "Condicions clares",
+    "intro": "Perquè no hi haja sorpreses per cap de les dos parts.",
+    "rows": [
+      [
+        "Pagament",
+        "La meitat en començar i l'altra meitat en entregar. Preferisc efectiu; també transferència o Bizum."
+      ],
+      [
+        "Què entra",
+        "El que acordem en tancar el pressupost. Depén del tipus de web."
+      ],
+      [
+        "IVA, domini i allotjament",
+        "No estan inclosos en els preus. Van a càrrec del client."
+      ],
+      [
+        "Canvis",
+        "El que es demane després de tancar el preu es cobra a banda, segons la grandària del canvi."
+      ],
+      [
+        "Mes de cobertura (opcional)",
+        "60 €. Durant un mes revise la web si alguna cosa falla, patix un atac o s'esborra alguna cosa. No inclou canvis de disseny ni de codi, excepte corregir una fallada de seguretat."
+      ]
+    ],
+    "changesTitle": "Quant costa un canvi",
+    "changes": [
+      [
+        "Canvi menut (un text, una foto, un horari)",
+        "des de 50 €"
+      ],
+      [
+        "Pàgina nova",
+        "des de 150 €"
+      ],
+      [
+        "Funció nova (reserves, pagaments, zona privada)",
+        "pressupost a banda"
+      ]
+    ]
   },
   "about": {
-    "title": "Qui hi ha darrere d'això",
-    "intro": "Em dic Héctor Jarque. Vaig començar des de zero estudiant DAW i fent projectes per compte propi, trencant coses i aprenent fins a entendre com funcionen de debò les webs.",
-    "location": "Visc a València. Treballo en remot sense problema, i si ets a prop podem prendre un cafè.",
-    "learning": "Vaig començar sense saber res i vaig anar construint projectes a poc a poc fins a poder desenvolupar webs completes i entendre el que hi ha darrere de cada part.",
-    "honesty": "No venc fum. Si alguna cosa no es pot fer, t'ho dic. Si es pot però no és bona idea per qualsevol motiu, també t'ho explico clar.",
-    "techTitle": "Tecnologia que sol utilitzar"
-  },
-  "projects": {
-    "title": "Algunes coses que he fet",
-    "intro": "Per continuar aprenent, he anat creant diferents projectes web",
-    "staticTag": "Web estàtica",
-    "dynamicTag": "Web dinàmica",
-    "hybridTag": "Web híbrida",
-    "portfolio": {
-      "title": "Aquest portfolio",
-      "description": "El lloc que estàs veient. Construït amb Angular, Kotlin, Spring Boot i MongoDB — inclou formulari de contacte funcional i suport multiidioma.",
-      "screenshotAlt": "Captura del portfolio"
-    },
-    "uwutrack": {
-      "title": "UwU-Track",
-      "description": "Plataforma local de scraping i lectura de manga. Afegeix la URL del teu manga favorit i UwU-Track el descarrega automàticament, mantenint-lo actualitzat capítol a capítol."
-    },
-    "experience": {
-      "tag": "Experiència laboral",
-      "title": "3 mesos en equip de desenvolupament fintech",
-      "description": "Frontend i backend, millora de funcionalitats i treball en entorn tecnològic real."
-    },
-    "demos": {
-      "title": "Diversos llocs web d'exemple",
-      "description": "Diferents estils i sectors per tenir referències reals del que es pot construir."
-    },
-    "viewProject": "Visitar web",
-    "viewOnGithub": "Veure a GitHub"
+    "title": "Qui la farà",
+    "paragraphs": [
+      "Soc Héctor Jarque, desenvolupador de programari, amb més d'un any d'experiència en el sector tecnològic construint programari en equip i per a productes reals.",
+      "Fora de la faena també construïsc els meus propis projectes, de principi a fi.",
+      "No venc fum. Si alguna cosa no es pot fer, o es pot però no et convé, t'ho dic clar."
+    ],
+    "workTitle": "Pots veure-ho funcionant",
+    "projects": [
+      {
+        "name": "hjarque.com",
+        "url": "https://hjarque.com/",
+        "text": "La meua pàgina d'entrada: qui soc i per on començar."
+      },
+      {
+        "name": "Este portfolio",
+        "url": "https://kallik.hjarque.com/",
+        "text": "Tota la informació, en tres idiomes i amb un formulari que m'arriba al correu."
+      },
+      {
+        "name": "Les demos",
+        "url": "https://demos.hjarque.com/",
+        "text": "Huit webs de negocis inventats que pots usar com un client."
+      }
+    ],
+    "moreTitle": "I prou més pel meu compte",
+    "more": [
+      "Un núvol propi, tipus OneDrive, fet des de zero",
+      "Aplicacions web completes, des de la base de dades fins a la pantalla",
+      "Els meus propis servidors, on publique i mantinc el que faig",
+      "Projectes de tota mena per a provar idees i continuar aprenent"
+    ]
   },
   "faq": {
     "title": "Preguntes freqüents",
-    "intro": "El que sol preguntar la gent abans de contactar",
-    "q1": "Quant costa fer una web?",
-    "q1Answer": "Depèn del tipus i del que necessitis. No hi ha un preu fix perquè cada projecte és diferent. Explica'm el que tens en ment i et preparo un pressupost sense compromís.",
-    "q2": "Quant de temps es tarda a fer una web?",
-    "q2Answer": "Una web estàtica senzilla pot estar llesta en 1-2 setmanes. Una dinàmica o híbrida pot portar 3-6 setmanes depenent de la complexitat. Et dono un temps estimat en preparar la proposta.",
-    "q3": "Necessito saber de tecnologia per treballar amb tu?",
-    "q3Answer": "Per a res. M'adapto a qualsevol nivell. Si tens mitja idea, la desenvolupem junts. Si ho tens tot clar, millor. No cal saber res de codi ni de servidors.",
-    "q4": "Quina diferència hi ha entre una web estàtica i una dinàmica?",
-    "q4Answer": "Una web estàtica mostra informació fixa i carrega molt ràpid. Una dinàmica permet coses com registres d'usuaris, filtres en temps real o connexió amb altres plataformes. La majoria de negocis petits comencen amb estàtica i amplien després.",
-    "q5": "Gestiones l'allotjament i el domini?",
-    "q5Answer": "No ho faig de sèrie, però puc encarregar-me'n si no vols maldecaps. Ho sumaria al pressupost. Si ja tens allotjament propi, també puc treballar amb ell.",
-    "q6": "Puc veure com queda abans de publicar-la?",
-    "q6Answer": "Sí, sempre. Abans de publicar res et mostro el resultat en un entorn de proves i fem totes les revisions necessàries. No es publica fins que estiguis conforme.",
-    "q7": "Puc fer canvis després que estigui publicada?",
-    "q7Answer": "Sí. Les primeres 2 setmanes de suport estan incloses per a ajustos menors. Per a canvis més grans després d'aquest període ho parlem com un projecte nou.",
-    "q8": "Treballes només amb empreses o també amb particulars?",
-    "q8Answer": "Amb ambdós. És igual si ets autònom, tens una pime o ets un particular que vol muntar alguna cosa. Si el projecte té sentit, m'interessa."
+    "items": [
+      [
+        "Quant costa una web?",
+        "Des de 350 € una web de presentació, 750 € una amb funcions i 1.200 € una amb zona privada, sense IVA, domini ni allotjament. El preu exacte es tanca després de parlar, sense compromís."
+      ],
+      [
+        "Quant es tarda?",
+        "Una web senzilla, de 2 setmanes a 1 mes. Una de complexa feta des de zero pot dur diversos mesos. Et done el termini amb el pressupost."
+      ],
+      [
+        "He de saber de tecnologia?",
+        "No. Només cal que sàpies què vols aconseguir; la resta ho veiem junts."
+      ],
+      [
+        "Quina diferència hi ha entre una web senzilla i una amb funcions?",
+        "La senzilla mostra informació. La que té funcions deixa que els clients reserven, busquen o òmplin alguna cosa, i per això porta més faena."
+      ],
+      [
+        "T'encarregues del domini i l'allotjament?",
+        "Si vols, m'encarregue de contractar-los i configurar-los, però el cost va a càrrec teu i no entra en el preu de la web. Si ja els tens, treballe amb ells."
+      ],
+      [
+        "Veig la web abans que es publique?",
+        "Sí. Te l'ensenye mentre la construïsc i acabada, abans de publicar-la."
+      ],
+      [
+        "I si vull canviar alguna cosa després?",
+        "Es pot, i es cobra a banda: des de 50 € un canvi menut i des de 150 € una pàgina nova."
+      ],
+      [
+        "Treballes també amb particulars?",
+        "Sí. Tant si eres autònom, tens una empresa o és un projecte personal."
+      ]
+    ]
   },
   "contact": {
     "title": "Parlem",
-    "emailPrompt": "El millor és que m'escriguis un correu explicant-me el que tens en ment.",
-    "existingSite": "Si ja tens una web, passa-me-la i li faig un cop d'ull. Puc donar-te feedback ràpid amb el que milloraria sense compromís ni cost.",
-    "noWorries": "No cal saber de tecnologia ni tenir-ho tot clar. Amb que sàpigues el que vols, ho tirem endavant.",
-    "formTitle": "Envia'm un missatge",
+    "paragraphs": [
+      "Explica'm què tens al cap. No cal tindre-ho tot clar.",
+      "Si ja tens una web, posa la seua adreça en el missatge. I si véns de les demos, apega ací el text que has copiat."
+    ],
     "name": "El teu nom",
-    "email": "El teu email",
+    "email": "El teu correu",
     "subject": "Assumpte",
     "message": "Missatge",
     "send": "Enviar",
-    "sending": "Enviant...",
-    "successMessage": "Missatge enviat! Et respondré en menys de 24h.",
-    "errorMessage": "Error en enviar. Escriu-me directament si el problema persisteix."
+    "sending": "Enviant…",
+    "success": "Missatge enviat. Et contestaré al correu que has indicat.",
+    "error": "No s'ha pogut enviar. Escriu-me directament al correu.",
+    "notice": "Uso les teues dades només per a contestar-te.",
+    "privacyLink": "Política de privacitat",
+    "helpTitle": "Per a preparar-te el pressupost m'ajuda saber",
+    "help": [
+      "A què es dedica el teu negoci",
+      "Què vols que la gent puga fer a la web",
+      "Si ja tens web, domini o logotip",
+      "Per a quan t'agradaria tindre-la"
+    ],
+    "next": "Després llig el teu missatge, parlem dels detalls i et passe un pressupost tancat. Sense compromís."
   },
   "validation": {
     "name": {
@@ -169,8 +339,8 @@
       "pattern": "Només lletres, espais i guions"
     },
     "email": {
-      "required": "L'email és obligatori",
-      "format": "Introdueix un email vàlid (ex: nom@domini.com)"
+      "required": "El correu és obligatori",
+      "format": "Escriu un correu vàlid"
     },
     "subject": {
       "minLength": "Mínim 3 caràcters"
@@ -179,45 +349,43 @@
       "minLength": "Mínim 10 caràcters"
     }
   },
-  "carousel": {
-    "prev": "Anterior",
-    "next": "Següent"
-  },
   "privacy": {
     "title": "Política de privacitat",
-    "linkLabel": "Política de privacitat",
     "close": "Tancar",
-    "responsible": {
-      "title": "Responsable del tractament",
-      "text": "Héctor Jarque — jarquebusiness@gmail.com. Aquesta política s'aplica a les dades recollides a través del formulari de contacte d'aquest lloc web."
-    },
-    "data": {
-      "title": "Dades que es recullen",
-      "text": "A través del formulari de contacte es recullen nom, adreça d'email, assumpte i missatge. No es recullen dades de pagament, dades sensibles ni dades de menors."
-    },
-    "purpose": {
-      "title": "Finalitat del tractament",
-      "text": "Les dades s'utilitzen exclusivament per respondre a la consulta enviada i, si escau, gestionar una proposta de col·laboració. No s'utilitzen per enviar publicitat ni per cap altra finalitat."
-    },
-    "legal": {
-      "title": "Base legal",
-      "text": "El tractament es basa en el consentiment de l'interessat, atorgat lliurement en enviar el formulari (art. 6.1.a del RGPD)."
-    },
-    "storage": {
-      "title": "Conservació de les dades",
-      "text": "Les dades es conserven el temps necessari per atendre la consulta. Un cop resolta, s'eliminen llevat que hi hagi una relació contractual que justifiqui la seva conservació."
-    },
-    "recipients": {
-      "title": "Destinataris",
-      "text": "No se cedeixen dades a tercers. Els missatges es reben en un compte de Gmail (Google LLC), subjecte a les condicions de privacitat de Google i a l'acord de transferència internacional de dades vigent."
-    },
-    "rights": {
-      "title": "Els teus drets",
-      "text": "Pots exercir els teus drets d'accés, rectificació, supressió, oposició, limitació i portabilitat escrivint a jarquebusiness@gmail.com. Si consideres que el tractament no és correcte, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."
-    },
-    "cookies": {
-      "title": "Cookies",
-      "text": "Aquest lloc no utilitza cookies de seguiment ni de tercers. Només s'utilitzen les cookies tècniques estrictament necessàries per al funcionament del lloc."
-    }
+    "updated": "Última actualització: desembre de 2026",
+    "sections": [
+      {
+        "title": "1. Responsable",
+        "text": "Héctor Jarque. Contacte per a qualsevol qüestió sobre les teues dades: jarquebusiness@gmail.com."
+      },
+      {
+        "title": "2. Dades que es tracten",
+        "text": "Les que escrius al formulari: nom, correu electrònic, assumpte i missatge. A més, per funcionament i seguretat, el servidor processa dades tècniques com l'adreça IP. No es demanen dades de pagament ni categories especials de dades. El formulari no s'adreça a menors de 14 anys."
+      },
+      {
+        "title": "3. Per a què s'usen",
+        "text": "Per a contestar la teua consulta, preparar un pressupost i, si l'acceptes, gestionar l'encàrrec. L'adreça IP s'usa per a evitar enviaments abusius. No s'envia publicitat ni s'elaboren perfils."
+      },
+      {
+        "title": "4. Base jurídica",
+        "text": "El teu consentiment en enviar el formulari i l'aplicació de mesures precontractuals que tu demanes (article 6.1.a i 6.1.b del RGPD). Per a evitar abusos, l'interés legítim (article 6.1.f)."
+      },
+      {
+        "title": "5. Quant de temps es conserven",
+        "text": "Mentre siguen necessàries per a atendre la teua consulta, un possible pressupost o l'encàrrec, i després durant els terminis que exigisca la llei. Pots demanar que s'esborren en qualsevol moment. El control d'enviaments per IP s'esborra en una hora; els registres tècnics del servidor es conserven el temps imprescindible."
+      },
+      {
+        "title": "6. Qui més hi intervé",
+        "text": "No es venen ni se cedixen dades. Hi intervenen com a proveïdors Google (el missatge arriba a un compte de Gmail) i Cloudflare (per on passa el trànsit de la web). Tots dos poden tractar dades fora de l'Espai Econòmic Europeu, a l'empara del Marc de Privacitat de Dades UE-EUA."
+      },
+      {
+        "title": "7. Els teus drets",
+        "text": "Pots demanar accés, rectificació, supressió, oposició, limitació i portabilitat de les teues dades, i retirar el consentiment, escrivint a jarquebusiness@gmail.com. Si creus que no s'ha respectat el teu dret, pots reclamar davant l'Agència Espanyola de Protecció de Dades (www.aepd.es)."
+      },
+      {
+        "title": "8. Galetes",
+        "text": "Esta web no usa galetes de seguiment ni de publicitat. Només guarda al teu navegador l'idioma i el mode clar o fosc que tries."
+      }
+    ]
   }
 }

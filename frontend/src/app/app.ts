@@ -1,33 +1,26 @@
-import { Component } from '@angular/core';
-import { Header } from './features/header/header.component';
-import { Intro } from './features/intro/intro.component';
-import { Services } from './features/services/services.component';
-import { Process } from './features/process/process.component';
-import { Includes } from './features/includes/includes.component';
-import { About } from './features/about/about.component';
-import { Projects } from './features/projects/projects.component';
-import { Faq } from './features/faq/faq.component';
+import { Component, inject } from '@angular/core';
+import { TranslationService, Lang } from './core/services/translation.service';
+import { UiStateService } from './core/services/ui-state.service';
+import { Types } from './features/types/types.component';
 import { Contact } from './features/contact/contact.component';
-import { Footer } from './features/footer/footer.component';
 import { PrivacyModal } from './features/privacy/privacy.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  templateUrl: './app.html',
-  styleUrl: './app.css',
-  imports: [
-    Header,
-    Intro,
-    Services,
-    Process,
-    Includes,
-    About,
-    Projects,
-    Faq,
-    Contact,
-    Footer,
-    PrivacyModal]
+  imports: [Types, Contact, PrivacyModal],
+  templateUrl: './app.html'
 })
 export class App {
+  protected readonly i18n = inject(TranslationService);
+  protected readonly ui = inject(UiStateService);
+  protected readonly year = new Date().getFullYear();
+  protected readonly languages: { code: Lang; label: string }[] = [
+    { code: 'es', label: 'Castellano' },
+    { code: 'cat', label: 'Català' },
+    { code: 'en', label: 'English' }
+  ];
+  protected readonly sections = [
+    ['tipos', 'types'], ['proceso', 'process'], ['condiciones', 'terms'], ['sobre-mi', 'about'], ['faq', 'faq'], ['contacto', 'contact']
+  ] as const;
 }

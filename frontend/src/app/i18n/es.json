@@ -1,167 +1,337 @@
 {
+  "meta": {
+    "title": "Héctor Jarque · Webs a medida para negocios",
+    "description": "Webs a medida, claras y fáciles de usar. Tipos de web, precios orientativos, qué incluye y cómo trabajo."
+  },
+  "skip": "Saltar al contenido",
   "nav": {
-    "whatIDo": "Qué hago",
-    "aboutMe": "Sobre mí",
-    "projects": "Proyectos",
-    "faq": "FAQ",
-    "contact": "Contacto"
+    "types": "Tipos y precios",
+    "process": "Cómo trabajo",
+    "terms": "Condiciones",
+    "about": "Sobre mí",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "light": "Claro",
+    "dark": "Oscuro"
   },
-  "header": {
-    "toggleTheme": "Cambiar tema",
-    "toggleMenu": "Abrir menú"
+  "hero": {
+    "title": "Hago webs a medida, claras y fáciles de usar",
+    "lead": "Sin cosas innecesarias. Cada web se diseña para tu negocio: me cuentas qué necesitas, lo acordamos y la construyo.",
+    "cta": "Pedir presupuesto",
+    "second": "Ver precios",
+    "sheetTitle": "De un vistazo",
+    "sheet": [
+      [
+        "Precio",
+        "Desde 350 € + IVA, cerrado antes de empezar"
+      ],
+      [
+        "Plazo",
+        "De 2 semanas a 1 mes una web sencilla"
+      ],
+      [
+        "Pago",
+        "50 % al empezar y 50 % al entregar"
+      ],
+      [
+        "Te atiendo en",
+        "Castellano, català e English"
+      ]
+    ]
   },
-  "intro": {
-    "heading": "Hago webs a medida, claras y fáciles de usar",
-    "tagline": "Sin cosas innecesarias. Cada web es única, puedo inspirarme en lo que te guste y adaptarla a lo que necesites",
-    "servicesOverview": "Hago webs adaptadas a cada caso: desde páginas simples hasta proyectos interactivos con formularios, buscadores, contenido dinámico o incluso webs solo de texto. Lo que necesites, se puede plantear y construir.",
-    "hostingNote": "Puedo encargarme del dominio y el hosting si quieres olvidarte de lo técnico, o dejarlo todo en tus manos. También puedo mantener la web mes a mes o entregarte todo (código, dominio y hosting) para que sea tuya sin dependencia."
+  "types": {
+    "title": "Qué web necesitas",
+    "intro": "Depende de lo que quieras que haga. Pulsa en cada una y mira la diferencia.",
+    "from": "Desde",
+    "examples": "Por ejemplo",
+    "list": [
+      {
+        "tab": "Para que te conozcan",
+        "name": "Web de presentación",
+        "text": "Enseña quién eres, qué ofreces, tus fotos, tu horario y cómo llegar. Quien la visita llama, escribe o va a verte.",
+        "examples": "Un bar, una peluquería, un fontanero o una clínica que quiere que la encuentren.",
+        "price": "350 €"
+      },
+      {
+        "tab": "Para que hagan cosas",
+        "name": "Web con funciones",
+        "text": "Además de informar, tus clientes hacen algo en ella: piden cita, reservan, buscan entre tus productos o te piden presupuesto con un formulario.",
+        "examples": "Un restaurante con reservas, una inmobiliaria con buscador o una academia con inscripciones.",
+        "price": "750 €"
+      },
+      {
+        "tab": "Para gestionarla tú",
+        "name": "Web con zona privada",
+        "text": "Tus clientes ven la web y tú tienes una parte con contraseña donde cambias precios y fotos, o ves las reservas y los pedidos.",
+        "examples": "Una tienda que actualiza su catálogo o un centro que lleva su agenda desde la web.",
+        "price": "1.200 €"
+      }
+    ],
+    "screen": {
+      "brand": "Tu negocio",
+      "head": "Bienvenido",
+      "button": "Llamar",
+      "search": "Buscar…",
+      "filters": [
+        "Hoy",
+        "Mañana",
+        "Sábado"
+      ],
+      "items": [
+        "13:30",
+        "14:00",
+        "14:30"
+      ],
+      "panel": [
+        "Reserva · Ana, 4",
+        "Reserva · Luis, 2",
+        "Pedido · n.º 18"
+      ],
+      "save": "Guardar"
+    },
+    "priceNote": "Precios orientativos. No incluyen el IVA, el dominio ni el hosting, que corren por tu cuenta. El definitivo es un presupuesto cerrado y sin compromiso, después de hablar y saber lo que necesitas.",
+    "demos": "¿No sabes cuál es la tuya? Prueba ocho webs de ejemplo como si fueras un cliente.",
+    "demosCta": "Ver las demos"
   },
-  "stats": {
-    "time": "Rápido",
-    "responseTime": "Tiempo de respuesta",
-    "type": "Fijo",
-    "budget": "Presupuesto cerrado",
-    "remote": "Remoto",
-    "langs": "Idiomas"
-  },
-  "services": {
-    "title": "Tipos de web que hago",
-    "intro": "Dependiendo de lo que necesites, puedo hacer diferentes tipos de web",
-    "static": {
-      "title": "Para mostrar lo que ofreces",
-      "description": "Página web sencilla y rápida, hecha a medida y sin complicaciones. Carga al instante y se aloja en cualquier sitio.",
-      "ideal": "Marcas que usan este tipo de web"
-    },
-    "dynamic": {
-      "title": "Para que tus usuarios interactúen",
-      "description": "Filtros, buscadores, contenido que cambia al instante, formularios inteligentes y conexiones con APIs externas.",
-      "ideal": "Plataformas que usan este tipo de web"
-    },
-    "hybrid": {
-      "title": "Para gestionar tu contenido",
-      "description": "Parte pública para clientes y parte privada para gestionar contenido sin tocar código.",
-      "ideal": "Servicios que usan este tipo de web"
-    },
-    "pricing": {
-      "title": "Sobre precios:",
-      "description": "Cada proyecto es distinto. Normalmente suelo estar por debajo del precio de mercado porque priorizo la experiencia y construir cosas bien hechas antes que inflar presupuestos. Según lo que necesites, ajustamos todo sin compromiso."
-    },
-    "demos": {
-      "title": "¿No sabes qué tipo de web necesitas?",
-      "description": "He preparado 8 demos para que puedas ver cómo quedaría tu negocio con cada estilo.",
-      "cta": "Ver demos"
-    }
+  "includes": {
+    "title": "Qué incluye cada una",
+    "intro": "Lo que viene de serie, sin palabras raras.",
+    "columns": [
+      "Presentación",
+      "Con funciones",
+      "Zona privada"
+    ],
+    "yes": "Sí",
+    "no": "No",
+    "optional": "Si hace falta",
+    "rows": [
+      [
+        "Se ve bien en móvil, tablet y ordenador",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Conexión segura (el candado del navegador)",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Preparada para que Google la entienda",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Carga rápida",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Botones para llamar, escribirte o abrir el mapa",
+        "y",
+        "y",
+        "y"
+      ],
+      [
+        "Formulario para que te escriban o pidan cita",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Buscador y filtros",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Conexión con otros servicios (mapas, reservas, pagos)",
+        "n",
+        "y",
+        "y"
+      ],
+      [
+        "Guarda información: reservas, pedidos o clientes",
+        "n",
+        "o",
+        "y"
+      ],
+      [
+        "Zona privada con tu usuario y contraseña",
+        "n",
+        "n",
+        "y"
+      ],
+      [
+        "Cambias textos, fotos y precios tú, sin saber programar",
+        "n",
+        "n",
+        "y"
+      ]
+    ],
+    "note": "El dominio (tu dirección en internet) y el hosting (donde vive la web) no van en el precio: corren por tu cuenta. Si quieres, me encargo yo de contratarlos y configurarlos."
   },
   "process": {
     "title": "Cómo trabajamos",
-    "intro": "Un proceso sencillo y sin sorpresas, de principio a fin",
-    "step1": {
-      "title": "Me cuentas tu idea",
-      "description": "Hablamos de lo que necesitas, sin compromiso ni tecnicismos. Puedes escribirme con media idea y lo vamos definiendo juntos."
-    },
-    "step2": {
-      "title": "Te preparo una propuesta",
-      "description": "Defino el alcance, el precio y el tiempo estimado. Sin letra pequeña. Si no encaja, no pasa nada."
-    },
-    "step3": {
-      "title": "Desarrollo la web",
-      "description": "Construyo la web con las tecnologías adecuadas para tu proyecto. Te voy informando del avance."
-    },
-    "step4": {
-      "title": "Revisamos juntos",
-      "description": "Te muestro el resultado antes de publicar y ajustamos lo que haga falta. Las revisiones están incluidas."
-    },
-    "step5": {
-      "title": "Publicación final",
-      "description": "La web sale a producción lista para funcionar. Te entrego accesos y te explico lo que necesites saber."
-    }
+    "intro": "Todo queda hablado antes de cerrar el precio.",
+    "steps": [
+      {
+        "title": "Hablamos",
+        "text": "Me cuentas tu idea, aunque sea a medias. Sin compromiso ni tecnicismos."
+      },
+      {
+        "title": "Presupuesto cerrado",
+        "text": "Te explico qué lleva la web, cuánto cuesta y cuánto tardo. Ajustamos lo que haga falta hasta que estés de acuerdo."
+      },
+      {
+        "title": "La construyo",
+        "text": "Con el 50 % pagado empiezo, y te voy enseñando cómo avanza."
+      },
+      {
+        "title": "Entrega",
+        "text": "Ves la web terminada, se paga el resto y la publico. Si quieres, te entrego el código y los accesos para que sea tuya."
+      }
+    ]
   },
-  "includes": {
-    "title": "Qué incluye tu web",
-    "intro": "Todo lo que viene de serie según el tipo de web, sin costes ocultos",
-    "note": "Dominio y hosting pueden gestionarse por separado o incluirse en el presupuesto si lo prefieres.",
-    "feature": {
-      "responsive": "Diseño responsive (móvil, tablet y escritorio)",
-      "https": "HTTPS y seguridad básica",
-      "seo": "SEO básico (meta tags, estructura correcta)",
-      "speed": "Optimización de velocidad de carga",
-      "support": "Soporte post-entrega (2 semanas)",
-      "contact": "Formulario de contacto funcional",
-      "api": "Integración con APIs externas",
-      "database": "Base de datos",
-      "admin": "Panel de administración",
-      "cms": "Gestión de contenido sin código"
-    }
+  "terms": {
+    "title": "Condiciones claras",
+    "intro": "Para que no haya sorpresas por ninguna de las dos partes.",
+    "rows": [
+      [
+        "Pago",
+        "La mitad al empezar y la otra mitad al entregar. Prefiero efectivo; también transferencia o Bizum."
+      ],
+      [
+        "Qué entra",
+        "Lo que acordemos al cerrar el presupuesto. Depende del tipo de web."
+      ],
+      [
+        "IVA, dominio y hosting",
+        "No están incluidos en los precios. Corren por cuenta del cliente."
+      ],
+      [
+        "Cambios",
+        "Lo que se pida después de cerrar el precio se cobra aparte, según el tamaño del cambio."
+      ],
+      [
+        "Mes de cobertura (opcional)",
+        "60 €. Durante un mes reviso la web si algo falla, sufre un ataque o se borra algo. No incluye cambios de diseño ni de código, salvo corregir un fallo de seguridad."
+      ]
+    ],
+    "changesTitle": "Cuánto cuesta un cambio",
+    "changes": [
+      [
+        "Cambio pequeño (un texto, una foto, un horario)",
+        "desde 50 €"
+      ],
+      [
+        "Página nueva",
+        "desde 150 €"
+      ],
+      [
+        "Función nueva (reservas, pagos, zona privada)",
+        "presupuesto aparte"
+      ]
+    ]
   },
   "about": {
-    "title": "Quién está detrás de esto",
-    "intro": "Me llamo Héctor Jarque. Empecé desde cero estudiando en DAW y haciendo proyectos por mi cuenta, rompiendo cosas y aprendiendo hasta entender cómo funcionan de verdad las webs.",
-    "location": "Vivo en Valencia. Trabajo en remoto sin problema, y si estás cerca podemos tomar un café.",
-    "learning": "Empecé sin tener ni idea y fui construyendo proyectos poco a poco hasta poder desarrollar webs completas y entender lo que hay detrás de cada parte.",
-    "honesty": "No vendo humo. Si algo no se puede hacer, te lo digo. Si se puede pero no es buena idea por cualquier motivo, también te lo explico claro.",
-    "techTitle": "Tecnología que suelo utilizar"
-  },
-  "projects": {
-    "title": "Algunas cosas que he hecho",
-    "intro": "Para seguir aprendiendo, he ido creando diferentes proyectos web",
-    "staticTag": "Web estática",
-    "dynamicTag": "Web dinámica",
-    "hybridTag": "Web híbrida",
-    "portfolio": {
-      "title": "Este portfolio",
-      "description": "El sitio que estás viendo. Construido con Angular, Kotlin, Spring Boot y MongoDB — incluye formulario de contacto funcional y soporte multiidioma.",
-      "screenshotAlt": "Captura del portfolio"
-    },
-    "uwutrack": {
-      "title": "UwU-Track",
-      "description": "Plataforma local de scrapeo y lectura de manga. Añade la URL de tu manga favorito y UwU-Track lo descarga automáticamente, manteniéndolo actualizado capítulo a capítulo."
-    },
-    "experience": {
-      "tag": "Experiencia laboral",
-      "title": "3 meses en equipo de desarrollo fintech",
-      "description": "Frontend y backend, mejora de funcionalidades y trabajo en entorno tecnológico real."
-    },
-    "demos": {
-      "title": "Varias webs de ejemplo",
-      "description": "Distintos estilos y sectores, para tener referencias reales de lo que se puede construir."
-    },
-    "viewProject": "Visitar web",
-    "viewOnGithub": "Ver en GitHub"
+    "title": "Quién la va a hacer",
+    "paragraphs": [
+      "Soy Héctor Jarque, desarrollador de software, con más de un año de experiencia en el sector tecnológico construyendo software en equipo y para productos reales.",
+      "Fuera del trabajo también construyo mis propios proyectos, de principio a fin.",
+      "No vendo humo. Si algo no se puede hacer, o se puede pero no te conviene, te lo digo claro."
+    ],
+    "workTitle": "Puedes verlo funcionando",
+    "projects": [
+      {
+        "name": "hjarque.com",
+        "url": "https://hjarque.com/",
+        "text": "Mi página de entrada: quién soy y por dónde empezar."
+      },
+      {
+        "name": "Este portfolio",
+        "url": "https://kallik.hjarque.com/",
+        "text": "Toda la información, en tres idiomas y con un formulario que me llega al correo."
+      },
+      {
+        "name": "Las demos",
+        "url": "https://demos.hjarque.com/",
+        "text": "Ocho webs de negocios inventados que puedes usar como un cliente."
+      }
+    ],
+    "moreTitle": "Y bastante más por mi cuenta",
+    "more": [
+      "Una nube propia, tipo OneDrive, hecha desde cero",
+      "Aplicaciones web completas, desde la base de datos hasta la pantalla",
+      "Mis propios servidores, donde publico y mantengo lo que hago",
+      "Proyectos de todo tipo para probar ideas y seguir aprendiendo"
+    ]
   },
   "faq": {
     "title": "Preguntas frecuentes",
-    "intro": "Lo que suele preguntar la gente antes de contactar",
-    "q1": "¿Cuánto cuesta hacer una web?",
-    "q1Answer": "Depende del tipo y de lo que necesites. No hay un precio fijo porque cada proyecto es distinto. Cuéntame qué tienes en mente y te preparo un presupuesto sin compromiso.",
-    "q2": "¿Cuánto tiempo se tarda en hacer una web?",
-    "q2Answer": "Una web estática sencilla puede estar lista en 1-2 semanas. Una dinámica o híbrida puede llevar 3-6 semanas dependiendo de la complejidad. Te doy un tiempo estimado al preparar la propuesta.",
-    "q3": "¿Necesito saber de tecnología para trabajar contigo?",
-    "q3Answer": "Para nada. Me adapto a cualquier nivel. Si tienes media idea, la desarrollamos juntos. Si tienes todo claro, mejor. No hace falta saber nada de código ni de servidores.",
-    "q4": "¿Qué diferencia hay entre una web estática y una dinámica?",
-    "q4Answer": "Una web estática muestra información fija y carga muy rápido. Una dinámica permite cosas como registros de usuarios, filtros en tiempo real o conexión con otras plataformas. La mayoría de negocios pequeños empiezan con estática y amplían después.",
-    "q5": "¿Gestionas el hosting y el dominio?",
-    "q5Answer": "No lo hago de serie, pero puedo encargarme si no quieres líos. Lo sumaría al presupuesto. Si ya tienes hosting propio, también puedo trabajar con él.",
-    "q6": "¿Puedo ver cómo queda antes de publicarla?",
-    "q6Answer": "Sí, siempre. Antes de publicar nada te muestro el resultado en un entorno de pruebas y hacemos todas las revisiones necesarias. No se publica hasta que estés conforme.",
-    "q7": "¿Puedo hacer cambios después de que esté publicada?",
-    "q7Answer": "Sí. Las primeras 2 semanas de soporte están incluidas para ajustes menores. Para cambios más grandes después de ese periodo lo hablamos como un proyecto nuevo.",
-    "q8": "¿Trabajas solo con empresas o también con particulares?",
-    "q8Answer": "Con ambos. Da igual si eres autónomo, tienes una pyme o eres un particular que quiere montar algo. Si el proyecto tiene sentido, me interesa."
+    "items": [
+      [
+        "¿Cuánto cuesta una web?",
+        "Desde 350 € una web de presentación, 750 € una con funciones y 1.200 € una con zona privada, sin IVA, dominio ni hosting. El precio exacto se cierra después de hablar, sin compromiso."
+      ],
+      [
+        "¿Cuánto se tarda?",
+        "Una web sencilla, de 2 semanas a 1 mes. Una compleja hecha desde cero puede llevar varios meses. Te doy el plazo junto con el presupuesto."
+      ],
+      [
+        "¿Tengo que saber de tecnología?",
+        "No. Con que sepas qué quieres conseguir, lo demás lo vemos juntos."
+      ],
+      [
+        "¿Qué diferencia hay entre una web sencilla y una con funciones?",
+        "La sencilla muestra información. La que tiene funciones deja que tus clientes reserven, busquen o rellenen algo, y por eso lleva más trabajo."
+      ],
+      [
+        "¿Te encargas del dominio y el hosting?",
+        "Si quieres, me encargo de contratarlos y configurarlos, pero su coste corre por tu cuenta y no va en el precio de la web. Si ya los tienes, trabajo con ellos."
+      ],
+      [
+        "¿Veo la web antes de que se publique?",
+        "Sí. Te la enseño mientras la construyo y terminada, antes de publicarla."
+      ],
+      [
+        "¿Y si quiero cambiar algo después?",
+        "Se puede, y se cobra aparte: desde 50 € un cambio pequeño y desde 150 € una página nueva."
+      ],
+      [
+        "¿Trabajas también con particulares?",
+        "Sí. Da igual si eres autónomo, tienes una empresa o es un proyecto personal."
+      ]
+    ]
   },
   "contact": {
     "title": "Hablamos",
-    "emailPrompt": "Lo mejor es que me escribas un correo contándome qué tienes en mente.",
-    "existingSite": "Si ya tienes una web, pásamela y le echo un vistazo. Puedo darte feedback rápido con lo que mejoraría sin compromiso ni coste.",
-    "noWorries": "No hace falta saber de tecnología ni tenerlo todo claro. Con que sepas lo que quieres, lo sacamos adelante.",
-    "formTitle": "Mándame un mensaje",
+    "paragraphs": [
+      "Cuéntame qué tienes en mente. No hace falta tenerlo todo claro.",
+      "Si ya tienes una web, incluye su dirección en el mensaje. Y si vienes de las demos, pega aquí el texto que has copiado."
+    ],
     "name": "Tu nombre",
     "email": "Tu email",
     "subject": "Asunto",
     "message": "Mensaje",
     "send": "Enviar",
-    "sending": "Enviando...",
-    "successMessage": "¡Mensaje enviado! Te responderé en menos de 24h.",
-    "errorMessage": "Error al enviar. Escríbeme directamente si el problema persiste."
+    "sending": "Enviando…",
+    "success": "Mensaje enviado. Te contestaré al correo que has indicado.",
+    "error": "No se ha podido enviar. Escríbeme directamente al correo.",
+    "notice": "Uso tus datos solo para contestarte.",
+    "privacyLink": "Política de privacidad",
+    "helpTitle": "Para prepararte el presupuesto me ayuda saber",
+    "help": [
+      "A qué se dedica tu negocio",
+      "Qué quieres que la gente pueda hacer en la web",
+      "Si ya tienes web, dominio o logotipo",
+      "Para cuándo te gustaría tenerla"
+    ],
+    "next": "Después leo tu mensaje, hablamos de los detalles y te paso un presupuesto cerrado. Sin compromiso."
   },
   "validation": {
     "name": {
@@ -170,7 +340,7 @@
     },
     "email": {
       "required": "El email es obligatorio",
-      "format": "Introduce un email válido (ej: nombre@dominio.com)"
+      "format": "Escribe un email válido"
     },
     "subject": {
       "minLength": "Mínimo 3 caracteres"
@@ -179,45 +349,43 @@
       "minLength": "Mínimo 10 caracteres"
     }
   },
-  "carousel": {
-    "prev": "Anterior",
-    "next": "Siguiente"
-  },
   "privacy": {
     "title": "Política de privacidad",
-    "linkLabel": "Política de privacidad",
     "close": "Cerrar",
-    "responsible": {
-      "title": "Responsable del tratamiento",
-      "text": "Héctor Jarque — jarquebusiness@gmail.com. Esta política aplica a los datos recogidos a través del formulario de contacto de este sitio web."
-    },
-    "data": {
-      "title": "Datos que se recogen",
-      "text": "A través del formulario de contacto se recogen nombre, dirección de email, asunto y mensaje. No se recogen datos de pago, datos sensibles ni datos de menores."
-    },
-    "purpose": {
-      "title": "Finalidad del tratamiento",
-      "text": "Los datos se usan exclusivamente para responder a la consulta enviada y, en su caso, gestionar una propuesta de colaboración. No se usan para envío de publicidad ni para ninguna otra finalidad."
-    },
-    "legal": {
-      "title": "Base legal",
-      "text": "El tratamiento se basa en el consentimiento del interesado, otorgado de forma libre al enviar el formulario (art. 6.1.a del RGPD)."
-    },
-    "storage": {
-      "title": "Conservación de los datos",
-      "text": "Los datos se conservan el tiempo necesario para atender la consulta. Una vez resuelta, se eliminan salvo que exista una relación contractual que justifique su conservación."
-    },
-    "recipients": {
-      "title": "Destinatarios",
-      "text": "No se ceden datos a terceros. Los mensajes se reciben en una cuenta de Gmail (Google LLC), sujeta a las condiciones de privacidad de Google y al acuerdo de transferencia internacional de datos vigente."
-    },
-    "rights": {
-      "title": "Tus derechos",
-      "text": "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a jarquebusiness@gmail.com. Si consideras que el tratamiento no es correcto, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es)."
-    },
-    "cookies": {
-      "title": "Cookies",
-      "text": "Este sitio no usa cookies de seguimiento ni de terceros. Solo se usan las cookies técnicas estrictamente necesarias para el funcionamiento del sitio."
-    }
+    "updated": "Última actualización: diciembre de 2026",
+    "sections": [
+      {
+        "title": "1. Responsable",
+        "text": "Héctor Jarque. Contacto para cualquier cuestión sobre tus datos: jarquebusiness@gmail.com."
+      },
+      {
+        "title": "2. Datos que se tratan",
+        "text": "Los que escribes en el formulario: nombre, correo electrónico, asunto y mensaje. Además, por funcionamiento y seguridad, el servidor procesa datos técnicos como la dirección IP. No se piden datos de pago ni categorías especiales de datos. El formulario no está dirigido a menores de 14 años."
+      },
+      {
+        "title": "3. Para qué se usan",
+        "text": "Para contestar a tu consulta, preparar un presupuesto y, si lo aceptas, gestionar el encargo. La dirección IP se usa para evitar envíos abusivos. No se envía publicidad ni se elaboran perfiles."
+      },
+      {
+        "title": "4. Base jurídica",
+        "text": "Tu consentimiento al enviar el formulario y la aplicación de medidas precontractuales que tú solicitas (artículo 6.1.a y 6.1.b del RGPD). Para evitar abusos, el interés legítimo (artículo 6.1.f)."
+      },
+      {
+        "title": "5. Cuánto tiempo se conservan",
+        "text": "Mientras sean necesarios para atender tu consulta, un posible presupuesto o el encargo, y después durante los plazos que exija la ley. Puedes pedir que se borren en cualquier momento. El control de envíos por IP se borra en una hora; los registros técnicos del servidor se conservan el tiempo imprescindible."
+      },
+      {
+        "title": "6. Quién más interviene",
+        "text": "No se venden ni se ceden datos. Intervienen como proveedores Google (el mensaje llega a una cuenta de Gmail) y Cloudflare (por donde pasa el tráfico de la web). Ambos pueden tratar datos fuera del Espacio Económico Europeo, al amparo del Marco de Privacidad de Datos UE-EE. UU."
+      },
+      {
+        "title": "7. Tus derechos",
+        "text": "Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos, y retirar tu consentimiento, escribiendo a jarquebusiness@gmail.com. Si crees que no se ha respetado tu derecho, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es)."
+      },
+      {
+        "title": "8. Cookies",
+        "text": "Esta web no usa cookies de seguimiento ni de publicidad. Solo guarda en tu navegador el idioma y el modo claro u oscuro que elijas."
+      }
+    ]
   }
 }

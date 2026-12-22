@@ -1,74 +1,41 @@
-import { Injectable, signal } from '@angular/core';
+import { Injectable, computed, effect, inject, signal } from '@angular/core';
+import { Meta, Title } from '@angular/platform-browser';
 import es from '../../i18n/es.json';
+import en from '../../i18n/en.json';
+import cat from '../../i18n/cat.json';
+import { stored, store } from './storage';
 
-export type Lang =
-  | 'es'
-  | 'en'
-  | 'cat'
-  | 'fr'
-  | 'it'
-  | 'de'
-  | 'pt'
-  | 'zh';
+const TEXTS = { es, cat, en } as const;
+export type Lang = keyof typeof TEXTS;
+export type Texts = typeof es;
 
-@Injectable({
-  providedIn: 'root'
-})
+function initialLang(): Lang {
+  const saved = stored('lang');
+  if (saved && saved in TEXTS) return saved as Lang;
+  const browser = navigator.language.split('-')[0];
+  if (browser === 'ca') return 'cat';
+  return browser === 'es' ? 'es' : 'en';
+}
+
+@Injectable({ providedIn: 'root' })
 export class TranslationService {
-  private translations: Record<string, any> = es;
-  private loaders: Record<Lang, () => Promise<any>> = {
-    es: () => import('../../i18n/es.json'),
-    en: () => import('../../i18n/en.json'),
-    cat: () => import('../../i18n/cat.json'),
-    fr: () => import('../../i18n/fr.json'),
-    it: () => import('../../i18n/it.json'),
-    de: () => import('../../i18n/de.json'),
-    pt: () => import('../../i18n/pt.json'),
-    zh: () => import('../../i18n/zh.json')
-  };
-
-  private _lang = signal<Lang>('es');
-  readonly lang = this._lang.asReadonly();
+  readonly lang = signal<Lang>(initialLang());
+  readonly t = computed<Texts>(() => TEXTS[this.lang()] as Texts);
 
   constructor() {
-    const savedLang = localStorage.getItem('lang') as Lang | null;
-
-    if (savedLang) {
-      this.setLang(savedLang);
-      return;
-    }
-
-    const browserLang = navigator.language.split('-')[0] as Lang;
-    const supported: Lang[] = [
-      'es',
-      'en',
-      'cat',
-      'fr',
-      'it',
-      'de',
-      'pt',
-      'zh'
-    ];
-
-    const lang = supported.includes(browserLang) ? browserLang : 'en';
-    this.setLang(lang);
+    const title = inject(Title);
+    const meta = inject(Meta);
+    effect(() => {
+      document.documentElement.lang = this.lang() === 'cat' ? 'ca' : this.lang();
+      store('lang', this.lang());
+      title.setTitle(this.t().meta.title);
+      meta.updateTag({ name: 'description', content: this.t().meta.description });
+    });
   }
 
-  async setLang(lang: Lang): Promise<void> {
-    if (lang === this._lang()) {
-      return;
-    }
-    const module = await this.loaders[lang]();
-    this.translations = module.default as Record<string, any>;
-    this._lang.set(lang);
-    localStorage.setItem('lang', lang);
-  }
-
+  /** Busca un texto por su clave ('a.b.c'); si no existe, devuelve la clave. */
   translate(key: string): string {
-    this._lang();
-    const value = key
-      .split('.')
-      .reduce((obj: any, k) => obj?.[k], this.translations);
-    return value ?? key;
+    const value = key.split('.').reduce<unknown>((node, part) => (node as Record<string, unknown> | undefined)?.[part], this.t());
+    return typeof value === 'string' ? value : key;
   }
 }

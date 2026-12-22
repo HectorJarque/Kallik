@@ -1,14 +1,23 @@
-import { Component, inject } from '@angular/core';
-import { TranslatePipe } from '../../shared/pipes/translate.pipe';
+import { Component, ElementRef, effect, inject, viewChild } from '@angular/core';
+import { TranslationService } from '../../core/services/translation.service';
 import { UiStateService } from '../../core/services/ui-state.service';
 
 @Component({
   selector: 'app-privacy-modal',
   standalone: true,
-  imports: [TranslatePipe],
-  templateUrl: './privacy.component.html',
-  styleUrl: './privacy.component.css'
+  templateUrl: './privacy.component.html'
 })
 export class PrivacyModal {
-  ui = inject(UiStateService);
+  protected readonly t = inject(TranslationService).t;
+  protected readonly ui = inject(UiStateService);
+  private readonly dialog = viewChild.required<ElementRef<HTMLDialogElement>>('dialog');
+
+  constructor() {
+    // <dialog> nativo: cierra con Escape y mantiene el foco dentro.
+    effect(() => {
+      const dialog = this.dialog().nativeElement;
+      if (this.ui.privacyOpen() && !dialog.open) dialog.showModal?.();
+      else if (!this.ui.privacyOpen() && dialog.open) dialog.close();
+    });
+  }
 }
