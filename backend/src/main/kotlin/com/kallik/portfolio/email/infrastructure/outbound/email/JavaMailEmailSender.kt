@@ -20,16 +20,16 @@ class JavaMailEmailSender(
         val helper = MimeMessageHelper(mime, false, "UTF-8")
 
         helper.setTo(toAddress)
-        helper.setFrom(InternetAddress(fromAddress, "Kallik Contact Form"))
+        helper.setFrom(InternetAddress(fromAddress, "Formulario del portfolio"))
         helper.setReplyTo(InternetAddress(message.email, message.name))
-        helper.setSubject("[Kallik] ${message.subject}")
+        helper.setSubject("[Portfolio] ${message.subject}")
         helper.setText(buildBody(message))
 
         mailSender.send(mime)
     }
 
     private fun buildBody(msg: ContactMessage) = """
-        Nuevo mensaje desde el formulario de contacto de JarqueBusiness:
+        Nuevo mensaje desde el formulario de contacto del portfolio:
         ─────────────────────────────────────────
         
         Datos del remitente:        
